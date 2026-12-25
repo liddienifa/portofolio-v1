@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dini · Product Design Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,600;9..40,700;9..40,800&family=Manrope:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top scroll progress bar -->
+  <div class="progress-track" aria-hidden="true">
+    <div class="progress-bar" id="progressBar"></div>
+  </div>
+
+  <!-- Floating Chapters button -->
+  <button
+    type="button"
+    class="chapters-btn"
+    id="openChaptersBtn"
+    aria-controls="chaptersSidebar"
+    aria-expanded="false"
+  >
+    <img src="assets/a1d21fb30de2a295.svg" alt="" width="20" height="20" />
+    <span>Chapters</span>
+  </button>
+
+  <!-- Chapter Sidebar Drawer -->
+  <div class="sidebar-backdrop" id="sidebarBackdrop" hidden></div>
+  <aside class="sidebar" id="chaptersSidebar" aria-label="Portfolio chapters" aria-hidden="true">
+    <button type="button" class="sidebar-close" id="closeChaptersBtn" aria-label="Close chapters">
+      <img src="assets/59e771c525dc1a50.svg" alt="" width="24" height="24" />
+    </button>
+    <p class="sidebar-title">Portfolio chapters</p>
+    <nav class="sidebar-nav" id="sidebarNav">
+      <button type="button" class="chapter-link is-active" data-target="slide-01"><span>01</span>Hello</button>
+      <button type="button" class="chapter-link" data-target="slide-02"><span>02</span>About</button>
+      <button type="button" class="chapter-link" data-target="slide-03"><span>03</span>Experience</button>
+      <button type="button" class="chapter-link" data-target="slide-04"><span>04</span>Case study</button>
+      <button type="button" class="chapter-link" data-target="slide-05"><span>05</span>The problem</button>
+      <button type="button" class="chapter-link" data-target="slide-06"><span>06</span>The journey</button>
+      <button type="button" class="chapter-link" data-target="slide-07"><span>07</span>Empathize</button>
+      <button type="button" class="chapter-link" data-target="slide-08"><span>08</span>Insights</button>
+      <button type="button" class="chapter-link" data-target="slide-09"><span>09</span>Define</button>
+      <button type="button" class="chapter-link" data-target="slide-10"><span>10</span>Ideate</button>
+      <button type="button" class="chapter-link" data-target="slide-11"><span>11</span>Structure</button>
+      <button type="button" class="chapter-link" data-target="slide-12"><span>12</span>Wireframe</button>
+      <button type="button" class="chapter-link" data-target="slide-13"><span>13</span>UI design</button>
+      <button type="button" class="chapter-link" data-target="slide-14"><span>14</span>Final design</button>
+      <button type="button" class="chapter-link" data-target="slide-15"><span>15</span>Test &amp; reflect</button>
+      <button type="button" class="chapter-link" data-target="slide-16"><span>16</span>Contact</button>
+    </nav>
+  </aside>
+
+  <!-- Floating Slide Controls -->
+  <div class="slide-pager" role="region" aria-label="Slide navigation">
+    <button type="button" class="pager-btn" id="prevSlideBtn" aria-label="Previous slide" disabled>
+      <img src="assets/c7814d59a5808d4c.svg" alt="" width="24" height="24" />
+    </button>
+    <div class="pager-count" aria-live="polite">
+      <span id="currentSlideNum">01</span>
+      <span class="pager-line" aria-hidden="true"></span>
+      <span>16</span>
+    </div>
+    <button type="button" class="pager-btn" id="nextSlideBtn" aria-label="Next slide">
+      <img src="assets/6b99f8577689a0b4.svg" alt="" width="24" height="24" />
+    </button>
+  </div>
+
+  <main>
+    <!-- Slide 01: Hero -->
+    <section class="slide bg-cream" id="slide-01" data-slide="1">
+      <div class="slide-inner">
+        <header class="slide-header">
+          <span>01 / 16</span>
+          <span>Dini · Product Design Portfolio</span>
+        </header>
+        <div class="slide-body">
+          <div class="hero-grid">
+            <div class="hero-copy">
+              <p class="eyebrow">Hi, I’m Dini.</p>
+              <h1 class="hero-title">
+                I turn <span class="text-green">curiosity</span> into useful digital experiences.
+              </h1>
+              <p class="hero-desc">
+                Aspiring Product Designer, creative entrepreneur, and Information Systems student who cares about people, practical problems, and thoughtful details.
+              </p>
+              <button type="button" class="continue-btn" id="continueBtn" aria-label="Continue to next section">
+                <img src="assets/ea8f467bc95ee106.svg" alt="" width="24" height="24" />
+              </button>
+            </div>
+            <div class="hero-visual">
+              <div class="portrait-arch" aria-hidden="true"></div>
+              <div class="portrait-frame">
+                <img src="assets/d80d8dd55e90e2e5.png" alt="Portrait of Liddieni Hanifa (Dini)" />
+              </div>
+              <span class="sticker sticker-ux" aria-hidden="true">UX</span>
+              <span class="sticker sticker-ui" aria-hidden="true">UI</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 02: About -->
+    <section class="slide bg-surface" id="slide-02" data-slide="2">
+      <div class="slide-inner">
+        <header class="slide-header">
+          <span>02 / 16</span>
+          <span>A little about me</span>
+        </header>
+        <div class="slide-body">
+          <h2 class="section-title">People first. Practical by nature.</h2>
+          <div class="about-grid">
+            <div class="about-copy">
+              <p class="lead-text">
+                I enjoy understanding how people make decisions, then turning what I learn into experiences that feel clear and enjoyable.
+              </p>
+              <p class="body-muted">
+                My Information Systems background taught me to connect business needs, technology, and user experience. Building Kembang Berseri made that connection real: I saw customer questions, daily operations, and small-business challenges up close.
+              </p>
+            </div>
+            <div class="numbered-list bordered-top">
+              <article class="list-row">
+                <span class="row-num">01</span>
+                <div>
+                  <h3>Curious</h3>
+                  <p>I ask before I assume.</p>
+                </div>
+              </article>
+              <article class="list-row">
+                <span class="row-num">02</span>
+                <div>
+                  <h3>Empathetic</h3>
+                  <p>I listen for the real need.</p>
+                </div>
+              </article>
+              <article class="list-row">
+                <span class="row-num">03</span>
+                <div>
+                  <h3>Practical</h3>
+                  <p>I focus on what helps most.</p>
+                </div>
+              </article>
+              <article class="list-row">
+                <span class="row-num">04</span>
+                <div>
+                  <h3>Business-aware</h3>
+                  <p>I design for people and reality.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 03: Experience -->
+    <section class="slide bg-cream" id="slide-03" data-slide="3">
+      <div class="slide-inner">
+        <header class="slide-header">
+          <span>03 / 16</span>
+          <span>Selected experience</span>
+        </header>
+        <div class="slide-body">
+          <h2 class="section-title">Learning through different roles.</h2>
+          <div class="exp-list">
+            <article class="exp-row">
+              <div class="exp-icon">
+                <img src="assets/6c631a2cca7d6612.svg" alt="" width="22" height="22" />
+              </div>
+              <span class="exp-num">01</span>
+              <div class="exp-info">
+                <p class="exp-org">GDGoC Universitas Gunadarma</p>
+                <h3>Associate UI/UX Core Team</h3>
+              </div>
+              <span class="exp-date">[Add date]</span>
+            </article>
+            <article class="exp-row">
+              <div class="exp-icon">
+                <img src="assets/8b4712d876a634ee.svg" alt="" width="22" height="22" />
+              </div>
+              <span class="exp-num">02</span>
+              <div class="exp-info">
+                <p class="exp-org">BAZNAS</p>
+                <h3>UI/UX Analyst Designer Intern</h3>
+              </div>
+              <span class="exp-date">[Add date]</span>
+            </article>
+            <article class="exp-row">
+              <div class="exp-icon">
+                <img src="assets/1d97f2718b457c9c.svg" alt="" width="22" height="22" />
+              </div>
+              <span class="exp-num">03</span>
+              <div class="exp-info">
+                <p class="exp-org">Kembang Berseri</p>
+                <h3>Founder</h3>
+              </div>
+              <span class="exp-date">[Add date]</span>
+            </article>
+            <article class="exp-row">
+              <div class="exp-icon">
+                <img src="assets/6aa4cbd835d69c8d.svg" alt="" width="22" height="22" />
+              </div>
+              <span class="exp-num">04</span>
+              <div class="exp-info">
+                <p class="exp-org">Girl Up Gunadarma</p>
+                <h3>Social Media Manager</h3>
+              </div>
+              <span class="exp-date">[Add date]</span>
+            </article>
+            <article class="exp-row">
+              <div class="exp-icon">
+                <img src="assets/b12ad50ebeb0e0bc.svg" alt="" width="22" height="22" />
+              </div>
+              <span class="exp-num">05</span>
+              <div class="exp-info">
+                <p class="exp-org">Google Gemini</p>
+                <h3>Student Ambassador</h3>
+              </div>
+              <span class="exp-date">[Add date]</span>
+            </article>
+          </div>
+          <p class="footnote">
+            Together, these roles shaped how I understand users, communicate ideas, collaborate, and solve problems with care.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 04: Featured Case Study -->
+    <section class="slide bg-green" id="slide-04" data-slide="4">
+      <div class="slide-inner">
+        <header class="slide-header slide-header-light">
+          <span>04 / 16</span>
+          <span>Featured case study</span>
+        </header>
+        <div class="slide-body">
+          <div class="case-grid">
+            <div class="case-copy">
+              <div class="tag-row">
+                <span class="tag tag-pink">End-to-end UX</span>
+                <span class="tag tag-sage">Small business</span>
+              </div>
+              <h2 class="case-title">
+                Making flower shopping <span class="text-pink">easier.</span>
+              </h2>
+              <p class="case-subtitle">
+                Designing a better digital experience for Kembang Berseri.
+              </p>
+              <dl class="case-meta">
+                <div>
+                  <dt>My role</dt>
+                  <dd>UX research · UI/UX design</dd>
+                </div>
+                <div>
+                  <dt>Project</dt>
+                  <dd>Independent case study</dd>
+                </div>
+                <div>
+                  <dt>Timeline</dt>
+                  <dd>June - August 2026</dd>
+                </div>
+              </dl>
+            </div>
+            <div class="case-phones">
+              <figure class="phone-card phone-tilt-left">
+                <div class="phone-screen">
+                  <img src="assets/c5f7664c555c657a.png" alt="Kembang Berseri product detail screen" class="img-top" />
+                </div>
+              </figure>
+              <figure class="phone-card phone-tilt-right">
+                <div class="phone-screen">
+                  <img src="assets/49083bdf8e17a2a3.png" alt="Kembang Berseri registration screen" class="img-top" />
+                </div>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 05: Understand -->
+    <section class="slide bg-cream" id="slide-05" data-slide="5">
+      <div class="slide-inner">
+        <header class="slide-header">
+          <span>05 / 16</span>
+          <span>Chapter 01 · Understand</span>
+        </header>
+        <div class="slide-body">
+          <h2 class="section-title">A simple order started with many questions.</h2>
+          <div class="understand-grid">
+            <div class="understand-copy">
+              <p class="eyebrow">Business context</p>
+              <p class="lead-text">
+                Kembang Berseri is a small flower business in Bogor offering artificial flowers, pipe-cleaner flowers, custom gifts, and creative workshops.
+              </p>
+              <p class="body-muted">
+                Customers found products on Instagram or TikTok, then moved to WhatsApp to ask about catalogs, prices, custom options, and orders.
+              </p>
+            </div>
+            <div class="challenge-card">
+              <p class="eyebrow text-green">Main design challenge</p>
+              <h3>How can product and price information become easier to find?</h3>
+              <p>
+                Make shopping easier for customers while helping the business answer fewer repeated questions.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 06: Existing Journey -->
+    <section class="slide bg-surface" id="slide-06" data-slide="6">
+      <div class="slide-inner">
+        <header class="slide-header">
+          <span>06 / 16</span>
+          <span>Chapter 01 · Existing journey</span>
+        </header>
+        <div class="slide-body">
+          <h2 class="section-title">From scattered messages to a clearer path.</h2>
+          <div class="journey-wrap">
+            <div class="journey-row">
+              <span class="journey-label">Before</span>
+              <div class="journey-step step-before"><small>01</small><strong>Discover on social media</strong></div>
+              <div class="journey-step step-before"><small>02</small><strong>Open WhatsApp</strong></div>
+              <div class="journey-step step-before"><small>03</small><strong>Ask for catalog</strong></div>
+              <div class="journey-step step-before"><small>04</small><strong>Wait for reply</strong></div>
+              <div class="journey-step step-before"><small>05</small><strong>Ask for price</strong></div>
+              <div class="journey-step step-before"><small>06</small><strong>Order</strong></div>
+            </div>
+            <div class="journey-arrow">
+              <img src="assets/d8773eb5bb7339fc.svg" alt="" width="24" height="24" />
+            </div>
+            <div class="journey-row">
+              <span class="journey-label">Designed path</span>
+              <div class="journey-step step-after"><small>01</small><strong>Browse</strong></div>
+              <div class="journey-step step-after"><small>02</small><strong>See prices</strong></div>
+              <div class="journey-step step-after"><small>03</small><strong>Choose details</strong></div>
+              <div class="journey-step step-after"><small>04</small><strong>Add to cart</strong></div>
+              <div class="journey-step step-after"><small>05</small><strong>Pay</strong></div>
+              <div class="journey-step step-after"><small>06</small><strong>Confirm</strong></div>
+            </div>
+          </div>
+          <p class="footnote">
+            The goal was not to add more steps. It was to make each step visible and predictable.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 07: Empathize -->
+    <section class="slide bg-cream" id="slide-07" data-slide="7">
+      <div class="slide-inner">
+        <header class="slide-header">
+          <span>07 / 16</span>
+          <span>Chapter 02 · Empathize</span>
+        </header>
+        <div class="slide-body">
+          <h2 class="section-title">I used two methods for two different questions.</h2>
+          <div class="methods-grid">
+            <article class="method-card">
+              <img src="assets/905d429b15780874.svg" alt="" width="24" height="24" />
+              <strong class="method-stat">6</strong>
+              <h3>User interviews</h3>
+              <p>To hear how people currently discover, compare, and order flowers.</p>
+            </article>
+            <article class="method-card">
+              <img src="assets/33fad363bd71675c.svg" alt="" width="24" height="24" />
+              <strong class="method-stat">36</strong>
+              <h3>Usability Testing participants</h3>
+              <p>To observe how people moved through the designed task flow.</p>
+            </article>
+          </div>
+          <div class="evidence-box evidence-box-wide">
+            <img src="assets/dc5cb3f984cf44a6.png" alt="Survey summary showing 36 responses" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 08: Research Synthesis -->
+    <section class="slide bg-surface" id="slide-08" data-slide="8">
+      <div class="slide-inner">
+        <header class="slide-header">
+          <span>08 / 16</span>
+          <span>Chapter 02 · Research synthesis</span>
+        </header>
+        <div class="slide-body">
+          <h2 class="section-title">What I was listening for.</h2>
+          <div class="synthesis-stack">
+            <p class="eyebrow">Evidence before conclusions</p>
+            <p class="lead-text">
+              The source confirms the research sample, but not the exact findings or quotes.
+            </p>
+            <p class="body-muted">
+              I would keep interview themes, survey results, and usability observations separate, then compare them before making a design decision.
+            </p>
+            <div class="evidence-box evidence-box-compact">
+              <img src="assets/4297e761da5b5cf7.png" alt="Thematic analysis sticky notes from research" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 09: Define -->
+    <section class="slide bg-cream" id="slide-09" data-slide="9">
+      <div class="slide-inner">
+        <header class="slide-header">
+          <span>09 / 16</span>
+          <span>Chapter 03 · Define</span>
+        </header>
+        <div class="slide-body">
+          <h2 class="section-title">One priority connected users and business.</h2>
+          <div class="define-grid">
+            <div class="four-ws-card">
+              <img src="assets/7b4deb5c4312a466.png" alt="The Four W's Technique diagram" />
+            </div>
+            <div class="venn-wrap">
+              <div class="venn-circle venn-user">
+                <img src="assets/08dfc8cf5dfaf1ab.svg" alt="" width="24" height="24" />
+                <strong>User need</strong>
+                <span>Clear product details without waiting</span>
+              </div>
+              <div class="venn-circle venn-business">
+                <img src="assets/a485dd2ddbaba1f2.svg" alt="" width="24" height="24" />
+                <strong>Business need</strong>
+                <span>Fewer repeated admin questions</span>
+              </div>
+              <div class="venn-center">
+                <img src="assets/4e8f2f38f4298284.svg" alt="" width="24" height="24" />
+                <span>Shared value</span>
+              </div>
+            </div>
+          </div>
+          <div class="callout-bar">
+            <span class="text-pink">The Four Why’s</span>
+            make information easy to find, so customers can shop with more confidence
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 10: Ideate -->
+    <section class="slide bg-surface" id="slide-10" data-slide="10">
+      <div class="slide-inner">
+        <header class="slide-header">
+          <span>10 / 16</span>
+          <span>Chapter 04 · Ideate</span>
+        </header>
+        <div class="slide-body">
+          <h2 class="section-title">I prioritized clarity before extra features.</h2>
+          <div class="ideate-grid">
+            <article class="ideate-card ideate-featured">
+              <span class="ideate-num">01 · Essential</span>
+              <h3>Browse products with visible categories and prices.</h3>
+              <p>This directly answers the main user problem.</p>
+            </article>
+            <article class="ideate-card">
+              <span class="ideate-num">02</span>
+              <h3>Product details</h3>
+              <p>Make options, package contents, and customization visible.</p>
+            </article>
+            <article class="ideate-card">
+              <span class="ideate-num">03</span>
+              <h3>Guided ordering</h3>
+              <p>Collect choices in one structured flow.</p>
+            </article>
+            <article class="ideate-card ideate-wide">
+              <span class="ideate-num">04</span>
+              <h3>Clear checkout</h3>
+              <p>Show cart, payment, and confirmation steps.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 11: Information Architecture -->
+    <section class="slide bg-cream" id="slide-11" data-slide="11">
+      <div class="slide-inner">
+        <header class="slide-header">
+          <span>11 / 16</span>
+          <span>Chapter 04 · Information architecture</span>
+        </header>
+        <div class="slide-body">
+          <h2 class="section-title">A small structure that follows the shopping decision.</h2>
+          <div class="ia-tree">
+            <div class="ia-root">Home</div>
+            <div class="ia-branches">
+              <div class="ia-col">
+                <div class="ia-node ia-node-head">Catalog</div>
+                <div class="ia-node">Category</div>
+                <div class="ia-node">Product detail</div>
+              </div>
+              <div class="ia-col">
+                <div class="ia-node ia-node-head">Order</div>
+                <div class="ia-node">Cart</div>
+                <div class="ia-node">Customer details</div>
+              </div>
+              <div class="ia-col">
+                <div class="ia-node ia-node-head">Payment</div>
+                <div class="ia-node">Payment method</div>
+                <div class="ia-node">Confirmation</div>
+              </div>
+              <div class="ia-col">
+                <div class="ia-node ia-node-head">About</div>
+                <div class="ia-node">Business story</div>
+                <div class="ia-node">Contact</div>
+              </div>
+            </div>
+          </div>
+          <div class="ia-flow">
+            <span>Discover</span>
+            <img src="assets/ec0c2e9e125a440d.svg" alt="" width="18" height="18" />
+            <span>Compare</span>
+            <img src="assets/ec0c2e9e125a440d.svg" alt="" width="18" height="18" />
+            <span>Customize</span>
+            <img src="assets/ec0c2e9e125a440d.svg" alt="" width="18" height="18" />
+            <span>Review</span>
+            <img src="assets/ec0c2e9e125a440d.svg" alt="" width="18" height="18" />
+            <span>Pay</span>
+            <img src="assets/ec0c2e9e125a440d.svg" alt="" width="18" height="18" />
+            <span>Confirm</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 12: Wireframe -->
+    <section class="slide bg-surface" id="slide-12" data-slide="12">
+      <div class="slide-inner">
+        <header class="slide-header">
+          <span>12 / 16</span>
+          <span>Chapter 05 · Wireframe</span>
+        </header>
+        <div class="slide-body">
+          <h2 class="section-title">Structure first, decoration later.</h2>
+          <div class="wireframe-grid">
+            <div class="wireframe-stage">
+              <img src="assets/63b74f85b874dd25.png" alt="Low-fidelity login wireframe" />
+              <img src="assets/7bca3294d051c663.png" alt="Low-fidelity cart wireframe" />
+              <img src="assets/601d40c57e9b4b9d.png" alt="Low-fidelity checkout wireframe" />
+            </div>
+            <div class="numbered-list">
+              <article class="list-row compact">
+                <span class="row-num">01</span>
+                <div>
+                  <h3>Visible categories</h3>
+                  <p>Help people narrow the catalog early.</p>
+                </div>
+              </article>
+              <article class="list-row compact">
+                <span class="row-num">02</span>
+                <div>
+                  <h3>Price near the product</h3>
+                  <p>Answer a key question before contact.</p>
+                </div>
+              </article>
+              <article class="list-row compact">
+                <span class="row-num">03</span>
+                <div>
+                  <h3>Options in context</h3>
+                  <p>Keep package and color choices near the item.</p>
+                </div>
+              </article>
+              <article class="list-row compact">
+                <span class="row-num">04</span>
+                <div>
+                  <h3>One clear next action</h3>
+                  <p>Reduce uncertainty at each step.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 13: UI Design System -->
+    <section class="slide bg-cream" id="slide-13" data-slide="13">
+      <div class="slide-inner">
+        <header class="slide-header">
+          <span>13 / 16</span>
+          <span>Chapter 06 · UI design</span>
+        </header>
+        <div class="slide-body">
+          <h2 class="section-title">Warm, handmade, and easy to scan.</h2>
+          <div class="ui-system-grid">
+            <div class="ui-card">
+              <div class="swatch-row">
+                <span class="swatch" style="background: #fcfacf"></span>
+                <div><strong>Cream</strong><small>#FCFACF</small></div>
+              </div>
+              <div class="swatch-row">
+                <span class="swatch" style="background: #ffc7bd"></span>
+                <div><strong>Coral</strong><small>#FFC7BD</small></div>
+              </div>
+              <div class="swatch-row">
+                <span class="swatch" style="background: #f9d6fe"></span>
+                <div><strong>Lilac</strong><small>#F9D6FE</small></div>
+              </div>
+              <div class="swatch-row">
+                <span class="swatch" style="background: #672450"></span>
+                <div><strong>Berry</strong><small>#672450</small></div>
+              </div>
+              <div class="swatch-row">
+                <span class="swatch" style="background: #2d1520"></span>
+                <div><strong>Plum</strong><small>#2D1520</small></div>
+              </div>
+            </div>
+            <div class="ui-card ui-type-card">
+              <p class="eyebrow">Typography</p>
+              <h3 class="type-specimen-title">Plus Sans Jakarta</h3>
+              <p class="body-muted">
+                Friendly rounded forms support the handmade brand, while strong weight contrast keeps product information clear.
+              </p>
+              <div class="type-weights">
+                <span class="w-800">Aa</span>
+                <span class="w-600">Aa</span>
+                <span class="w-400">Aa</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 14: Final Interface -->
+    <section class="slide bg-surface" id="slide-14" data-slide="14">
+      <div class="slide-inner">
+        <header class="slide-header">
+          <span>14 / 16</span>
+          <span>Chapter 06 · Final interface</span>
+        </header>
+        <div class="slide-body">
+          <h2 class="section-title">The design makes the product journey visible.</h2>
+          <div class="mockup-strip">
+            <figure class="mockup-phone">
+              <img src="assets/9210bda21b8c519f.png" alt="Kembang Berseri home page" />
+            </figure>
+            <figure class="mockup-phone is-offset">
+              <img src="assets/ed8b0a0805e2074f.png" alt="Kembang Berseri catalog page" />
+            </figure>
+            <figure class="mockup-phone">
+              <img src="assets/ddf09edf0e0aa59e.png" alt="Kembang Berseri product detail page" class="img-top" />
+            </figure>
+            <figure class="mockup-phone is-offset">
+              <img src="assets/7ea4378b3ad4d84f.png" alt="Kembang Berseri cart page" />
+            </figure>
+            <figure class="mockup-phone">
+              <img src="assets/4b993b3c661b7bf6.png" alt="Kembang Berseri payment page" />
+            </figure>
+          </div>
+          <div class="pill-row">
+            <span class="pill">01 · Category-led discovery</span>
+            <span class="pill">02 · Price shown early</span>
+            <span class="pill">03 · Choices grouped clearly</span>
+            <span class="pill">04 · Guided checkout</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 15: Test & Reflect -->
+    <section class="slide bg-cream" id="slide-15" data-slide="15">
+      <div class="slide-inner">
+        <header class="slide-header">
+          <span>15 / 16</span>
+          <span>Chapter 07 · Test &amp; reflect</span>
+        </header>
+        <div class="slide-body">
+          <h2 class="section-title">Testing should show what to improve next.</h2>
+          <div class="test-grid">
+            <div class="test-copy">
+              <div>
+                <p class="eyebrow">Prototype Test</p>
+                <p class="lead-text">36 participants explored the main flow.</p>
+              </div>
+              <a
+                class="proto-link"
+                href="https://www.figma.com/proto/aws2uVJrmkhUZdJjVYk1DJ/Website-Kembang-Berseri?node-id=153-4449&viewport=541%2C424%2C0.08&t=i9JvuNzcZlRbb2ZA-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=153%3A4449&page-id=11%3A5"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span>Figma Prototype URL</span>
+                <img src="assets/72098ec28a4adf8f.svg" alt="" width="24" height="24" />
+              </a>
+            </div>
+            <div class="numbered-list">
+              <article class="list-row compact">
+                <span class="row-num">01</span>
+                <div>
+                  <h3>Understanding users</h3>
+                  <p>Ask what people need before deciding what to build.</p>
+                </div>
+              </article>
+              <article class="list-row compact">
+                <span class="row-num">02</span>
+                <div>
+                  <h3>Prioritizing</h3>
+                  <p>A clear main problem makes feature decisions easier.</p>
+                </div>
+              </article>
+              <article class="list-row compact">
+                <span class="row-num">03</span>
+                <div>
+                  <h3>Balancing needs</h3>
+                  <p>Useful experiences can also reduce business effort.</p>
+                </div>
+              </article>
+              <article class="list-row compact">
+                <span class="row-num">04</span>
+                <div>
+                  <h3>Next iteration</h3>
+                  <p>Validate the full mobile flow and improve it with verified test evidence.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 16: Thank You / Contact -->
+    <section class="slide bg-green" id="slide-16" data-slide="16">
+      <div class="slide-inner">
+        <header class="slide-header slide-header-light">
+          <span>16 / 16</span>
+          <span>Thank you</span>
+        </header>
+        <div class="slide-body">
+          <div class="contact-grid">
+            <div class="contact-copy">
+              <p class="eyebrow text-cream">One last thing—</p>
+              <h2 class="case-title">
+                Let’s create something <span class="text-pink">meaningful.</span>
+              </h2>
+              <p class="contact-desc">
+                I’m a curious, thoughtful, and business-aware aspiring Product Designer. I’m excited to learn, collaborate, and grow through Arkavidia UI/UX Academy.
+              </p>
+              <div class="contact-links">
+                <a class="contact-link" href="mailto:hi.liddienihanifa@gmail.com">
+                  <img src="assets/3788454369ffd29a.svg" alt="" width="24" height="24" />
+                  <span>hi.liddienihanifa@gmail.com</span>
+                </a>
+                <a
+                  class="contact-link"
+                  href="https://www.linkedin.com/in/liddienifa"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <img src="assets/23179043165be738.svg" alt="" width="24" height="24" />
+                  <span>www.linkedin.com/in/liddienifa</span>
+                </a>
+                <a
+                  class="contact-link contact-link-url"
+                  href="https://www.figma.com/design/aws2uVJrmkhUZdJjVYk1DJ/Website-Kembang-Berseri?node-id=11-4&t=qKpgqeMXR4SH5igU-1"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <img src="assets/4e44f4be02e7ad4a.svg" alt="" width="24" height="24" />
+                  <span>https://www.figma.com/design/aws2uVJrmkhUZdJjVYk1DJ/Website-Kembang-Berseri?node-id=11-4&amp;t=qKpgqeMXR4SH5igU-1</span>
+                </a>
+              </div>
+            </div>
+            <div class="contact-phones">
+              <figure class="contact-phone contact-tilt-left">
+                <img src="assets/64a63bfb8f774b5f.png" alt="Kembang Berseri product collection" />
+              </figure>
+              <figure class="contact-phone contact-tilt-right">
+                <img src="assets/7a4b89492b082193.png" alt="Kembang Berseri graduation collection" />
+              </figure>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
